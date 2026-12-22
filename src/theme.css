@@ -5,22 +5,22 @@
   --font-sans: "Chivo", ui-sans-serif, system-ui, -apple-system, sans-serif;
   --font-mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace;
 
-  --color-canvas: #f3f4f1;
-  --color-surface: #fafbfa;
-  --color-raised: #e3e4e2;
-  --color-ink: #0d0e18;
-  --color-soft: #4d4e55;
-  --color-faint: #8c8d8f;
-  --color-line: #0d0e18;
-  --color-accent: #1b1f3b;
-  --color-accent2: #c6f432;
-  --color-accent3: #e4f4b0;
-  --color-mint: #d7d8d9;
-  --color-deep: #13162a;
-  --color-on-accent: #f3f4f1;
-  --color-good: #2f7d5b;
-  --color-warn: #c98a1e;
-  --color-bad: #c2412d;
+  --color-canvas: #0b0d17;
+  --color-surface: #171923;
+  --color-raised: #21232c;
+  --color-ink: #fbfef1;
+  --color-soft: #b3b6b0;
+  --color-faint: #7c7e7d;
+  --color-line: #ffffff;
+  --color-accent: #c6f432;
+  --color-accent2: #dcf880;
+  --color-accent3: #43521f;
+  --color-mint: #21291a;
+  --color-deep: #07080e;
+  --color-on-accent: #0b0d17;
+  --color-good: #3fcf8e;
+  --color-warn: #f2b445;
+  --color-bad: #ff6b6b;
 
   --radius-card: 22px;
   --radius-ctl: 12px;
@@ -28,7 +28,7 @@
 }
 
 :root {
-  color-scheme: light;
+  color-scheme: dark;
   --display-weight: 650;
   --display-tracking: -0.035em;
 }

@@ -1,0 +1,16 @@
+{
+  "name": "Voltiq",
+  "short_name": "Voltiq",
+  "description": "AI loss-detection software that reads smart-meter and feeder data, separates suspected theft from technical faults, and routes field crews to the investigations worth the most, so distribution companies recover revenue and regulators see where power goes.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3f4f1",
+  "theme_color": "#f3f4f1",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

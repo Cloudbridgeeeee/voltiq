@@ -3,8 +3,8 @@ import type { Business } from './types'
 export const business: Business = {
   slug: 'voltiq',
   name: 'Voltiq',
-  domain: 'voltiq.site',
-  email: 'segun@voltiq.site',
+  domain: 'voltiq.website',
+  email: 'segun@voltiq.website',
   tagline: 'Stop energy loss before it hits the meter.',
   industries: ['Energy & Utilities'],
   description:

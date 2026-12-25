@@ -10,7 +10,7 @@ Marketing website and interactive product demonstration for Voltiq.
 - Founder: Segun Fagbemi (Founder & CEO)
 - Co-founder: Ikenna Chukwu (Co-founder & CTO)
 - Co-founder: Amina Yusuf (Co-founder, Regulation & Policy)
-- Contact: segun@voltiq.site
+- Contact: segun@voltiq.website
 - Business model: Annual licence per feeder or meter volume band
 
 ## Stack

@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /workspace
 
-Sitemap: https://voltiq.site/sitemap.xml
+Sitemap: https://voltiq.website/sitemap.xml

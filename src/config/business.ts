@@ -5,6 +5,8 @@ export const business: Business = {
   name: 'Voltiq',
   domain: 'voltiq.website',
   email: 'segun@voltiq.website',
+  address: '14 Adeola Odeku Street, Victoria Island, Lagos',
+  phone: { display: '0703 387 2545', tel: '+2347033872545' },
   tagline: 'Stop energy loss before it hits the meter.',
   industries: ['Energy & Utilities'],
   description:
